@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct SwiftUIMVVMCExampleAppApp: App {
+struct SwiftUIMVVMCExampleApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainCoordinatorView()
         }
     }
 }
